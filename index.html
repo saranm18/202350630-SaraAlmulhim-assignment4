@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio website for a Computer Science student.">
+    <title>Sara | CS Student Portfolio</title>
+    <!-- Website icon -->
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <!-- Link to the external CSS file -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header and navigation -->
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Main navigation">
+            <!-- Portfolio name -->
+            <a class="logo" href="#home">Sara's portfolio</a>
+            <!-- Navigation links to different sections of the page -->
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#skills">Skills</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <!-- Button used by JavaScript to switch between light and dark themes --> 
+            <button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch color theme">
+                🌙
+            </button>
+        </nav>
+    </header>
+    <!-- Home section --> 
+    <main>
+        <section id="home" class="hero">
+            <div class="container hero-content">
+                <p id="greeting" class="eyebrow">Hello!</p>
+                <h1>I'm Sara, a Computer Science student.</h1>
+                <p class="hero-text">
+                    I enjoy building simple, useful web applications and learning how software
+                    can solve real problems.
+                </p>
+                <!-- Buttons that take the user to the Projects and Contact sections -->
+                <div class="hero-actions">
+                    <a class="button primary-button" href="#projects">View My Projects</a>
+                    <a class="button secondary-button" href="#contact">Contact Me</a>
+                </div>
+            </div>
+        </section>
+        <!-- About me section -->
+        <section id="about" class="section">
+            <div class="container two-column">
+                <div>
+                    <p class="section-label">About Me</p>
+                    <h2>Learning by building.</h2>
+                </div>
+
+                <div class="about-text">
+                    <p>
+                        I am a Computer Science student interested in web development, software
+                        engineering, and creating clear user experiences.
+                    </p>
+                    <p>
+                        I have worked on university projects involving reservation systems,
+                        parking applications, data structures, and front-end development.
+                    </p>
+                </div>
+            </div>
+        </section>
+        <!-- Projects section -->
+        <section id="projects" class="section alt-section">
+            <div class="container">
+                <p class="section-label">Projects</p>
+                <h2>Some work I have done!</h2>
+                <!-- Buttons used to filter projects by category -->
+                <div class="project-filters">
+                    <button class="filter-button active" type="button" data-filter="all">All</button>
+                    <button class="filter-button" type="button" data-filter="java">Java</button>
+                    <button class="filter-button" type="button" data-filter="software">Software Engineering</button>
+                </div>
+                <!-- Dropdown to sort projects by name -->
+                <div class="project-sort">
+                    <label for="projectSort">Sort Projects:</label>
+                    <select id="projectSort">
+                        <option value="default">Default Order</option>
+                        <option value="az">Name (A-Z)</option>
+                        <option value="za">Name (Z-A)</option>
+                    </select>
+                </div>
+                <div class="project-grid">
+                     <!-- Cinema Reservation System project -->
+                    <article class="project-card" data-category="java">
+                        <img
+                            src="assets/images/cinema-project.svg"
+                            alt="Illustration placeholder for a cinema reservation system project"
+                            loading="lazy"
+                        >
+                        <div class="project-card-content">
+                            <h3>Cinema Reservation System</h3>
+                            <p>
+                                A team project for managing movie listings, seats, and customer
+                                reservations using object-oriented programming concepts.
+                            </p>
+                            <p class="project-tags">Java · OOP · Team Project</p>
+                        </div>
+                    </article>
+                    <!-- Parking Reservation App project -->
+                    <article class="project-card" data-category="software">
+                        <img
+                            src="assets/images/parking-project.svg"
+                            alt="Illustration placeholder for a parking reservation application project"
+                            loading="lazy"
+                        >
+                        <div class="project-card-content">
+                            <h3>Parking Reservation App</h3>
+                            <p>
+                                A software engineering project designed to help students view
+                                parking availability and reserve suitable parking spaces.
+                            </p>
+                            <p class="project-tags">Software Engineering · UI · Team Project</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <!-- GitHub Repositories section -->
+        <section id="github" class="section">
+            <div class="container">
+                <p class="section-label">GitHub</p>
+                <h2>My GitHub Repositories</h2>
+                <p id="githubStatus" role="status" aria-live="polite">
+                    GitHub repositories will appear here soon.
+                </p>
+                <div id="githubRepos" class="project-grid"></div>
+            </div>
+        </section>
+        <!-- Skills section -->
+        <section id="skills" class="section">
+            <div class="container">
+                <p class="section-label">Skills</p>
+                <h2>Tools and technologies I am developing.</h2>
+
+                <div class="skills-grid">
+                    <div class="skill-item">HTML</div>
+                    <div class="skill-item">CSS</div>
+                    <div class="skill-item">JavaScript</div>
+                    <div class="skill-item">Java</div>
+                    <div class="skill-item">Git & GitHub</div>
+                    <div class="skill-item">Problem Solving</div>
+                </div>
+            </div>
+        </section>
+        <!-- Contact section -->
+        <section id="contact" class="section alt-section">
+            <div class="container contact-layout">
+                <div>
+                    <p class="section-label">Contact</p>
+                    <h2>Let's get in touch.</h2>
+                    <p>
+                        This form is for demonstration only. It does not send data to a backend.
+                    </p>
+                </div>
+
+                <form id="contactForm" class="contact-form" action="#" method="post" novalidate>
+                    <!-- Name input -->
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input
+                            id="name"
+                            name="name"
+                            type="text"
+                            placeholder="Your name"
+                            required
+                            aria-describedby="nameError"
+                        >
+                        <p id="nameError" class="input-error"></p>
+                    </div>
+                    <!-- Email input -->
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input
+                            id="email"
+                            name="email"
+                            type="email"
+                            placeholder="name@example.com"
+                            required
+                            aria-describedby="emailError"
+                        >
+                        <p id="emailError" class="input-error"></p>
+                    </div>
+                    <!-- Message input -->
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="5"
+                            placeholder="Write your message"
+                            required
+                            aria-describedby="messageError"
+                        ></textarea>
+                        <p id="messageError" class="input-error"></p>
+                    </div>
+                    <!-- JavaScript displays a confirmation message after submission -->
+                    <button class="button primary-button" type="submit">Send Message</button>
+                    <p id="formStatus" class="form-status" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-content">
+            <p>© <span id="year"></span> Sara. Built with HTML, CSS, and JavaScript.</p>
+            <a href="#home">Back to top ↑</a>
+        </div>
+    </footer>
+    <!-- Link to the external JavaScript file -->
+    <script src="js/script.js"></script>
+</body>
+</html>

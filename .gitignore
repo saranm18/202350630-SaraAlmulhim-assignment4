@@ -1,0 +1,13 @@
+#macOS files
+.DS_Store
+#Editor settings
+.vscode/
+#Dependencies
+node_modules/
+#Environment variables
+.env
+#AI evidence files
+ai-evidence/
+conversations/
+artifacts/
+*-ai-evidence.zip
