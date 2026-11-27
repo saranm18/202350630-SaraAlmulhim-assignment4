@@ -238,3 +238,42 @@ async function loadGitHubRepos() {
         }
 
 loadGitHubRepos();
+//Information displayed in the project details popup
+const projectDetails = {
+    cinema: {
+        title: "Cinema Reservation System",
+        description: "A team project developed to manage movie listings, seat availability, and customer reservations.",
+        technologies: "Java, Object-Oriented Programming, Data Structures",
+        learning: "Improved my programming, problem-solving, and teamwork skills."
+    },
+    parking: {
+        title: "Parking Reservation App",
+        description: "A software engineering project designed to help students find and reserve available parking spaces.",
+        technologies: "Figma, UI Design, Software Engineering",
+        learning: "Developed my skills in requirements analysis, interface design, and teamwork."
+    }
+};
+//Select project popup elements
+const projectModal = document.getElementById("projectModal");
+const detailsButtons = document.querySelectorAll(".details-button");
+const closeModal = document.getElementById("closeModal");
+const modalTitle = document.getElementById("modalTitle");
+const modalDescription = document.getElementById("modalDescription");
+const modalTechnologies = document.getElementById("modalTechnologies");
+const modalLearning = document.getElementById("modalLearning");
+//Display information about the selected project
+detailsButtons.forEach(button => {
+    button.addEventListener("click", () => {
+        const projectId = button.dataset.project;
+        const project = projectDetails[projectId];
+        modalTitle.textContent = project.title;
+        modalDescription.textContent = project.description;
+        modalTechnologies.textContent = project.technologies;
+        modalLearning.textContent = project.learning;
+        projectModal.showModal();
+    });
+});
+//Close the project details popup
+closeModal.addEventListener("click", () => {
+    projectModal.close();
+});

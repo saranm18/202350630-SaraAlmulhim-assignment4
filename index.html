@@ -110,6 +110,10 @@
                                 reservations using object-oriented programming concepts.
                             </p>
                             <p class="project-tags">Java · OOP · Team Project</p>
+                            <button class="button secondary-button details-button"
+                                    type="button" data-project="cinema">
+                                View Details
+                            </button>
                         </div>
                     </article>
                     <!-- Parking Reservation App project -->
@@ -126,6 +130,10 @@
                                 parking availability and reserve suitable parking spaces.
                             </p>
                             <p class="project-tags">Software Engineering · UI · Team Project</p>
+                            <button class="button secondary-button details-button"
+                                    type="button" data-project="parking">
+                                View Details
+                            </button>
                         </div>
                     </article>
                 </div>
@@ -250,6 +258,26 @@
             <a href="#home">Back to top ↑</a>
         </div>
     </footer>
+    <!-- Project details popup -->
+    <dialog id="projectModal" class="project-modal"
+    aria-labelledby="modalTitle">
+
+    <button id="closeModal" class="close-modal"
+        type="button" aria-label="Close project details">
+    &times;
+    </button>
+
+    <h2 id="modalTitle"></h2>
+
+    <h3>Project Overview</h3>
+    <p id="modalDescription"></p>
+
+    <h3>Technologies</h3>
+    <p id="modalTechnologies"></p>
+
+    <h3>Learning Outcomes</h3>
+    <p id="modalLearning"></p>
+    </dialog>
     <!-- Link to the external JavaScript file -->
     <script src="js/script.js"></script>
 </body>
