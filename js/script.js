@@ -268,21 +268,21 @@ async function loadGitHubRepos() {
         });
 
         // Display the number of selected repositories
-            if (repositories.length === 0) {
-                githubStatus.textContent =
-                    "No featured repositories available at the moment.";
-            } else {
-                githubStatus.textContent =
-                    `Showing ${repositories.length} featured repositories.`;
-            }
-            } catch (error) {
-                console.error(error);
-                githubStatus.textContent =
-                "Unable to load GitHub repositories. Please try again.";
-            // Show the retry button when the request fails
-            githubRetry.hidden = false;
-            }
+        if (repositories.length === 0) {
+            githubStatus.textContent =
+                "No featured repositories available at the moment.";
+        } else {
+            githubStatus.textContent =
+                `Showing ${repositories.length} featured repositories.`;
         }
+    } catch (error) {
+        console.error(error);
+        githubStatus.textContent =
+            "Unable to load GitHub repositories. Please try again.";
+        // Show the retry button when the request fails
+        githubRetry.hidden = false;
+    }
+}
 
 loadGitHubRepos();
 // Retry the GitHub request when the button is clicked

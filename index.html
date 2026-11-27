@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -12,6 +13,7 @@
     <!-- Link to the external CSS file -->
     <link rel="stylesheet" href="css/styles.css">
 </head>
+
 <body>
     <!-- Header and navigation -->
     <header class="site-header">
@@ -26,13 +28,13 @@
                 <a href="#skills">Skills</a>
                 <a href="#contact">Contact</a>
             </div>
-            <!-- Button used by JavaScript to switch between light and dark themes --> 
+            <!-- Button used by JavaScript to switch between light and dark themes -->
             <button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch color theme">
                 🌙
             </button>
         </nav>
     </header>
-    <!-- Home section --> 
+    <!-- Home section -->
     <main>
         <section id="home" class="hero">
             <div class="container hero-content">
@@ -60,19 +62,19 @@
 
                 <div class="about-text">
                     <p>
-                        I am a Computer Science student at King Fahd University of 
-                        Petroleum &amp; Minerals (KFUPM), interested in web development, 
+                        I am a Computer Science student at King Fahd University of
+                        Petroleum &amp; Minerals (KFUPM), interested in web development,
                         software engineering, and problem-solving.
                     </p>
                     <p>
-                        Throughout my studies, I have gained practical experience in 
-                        programming, database systems, and user interface design through 
+                        Throughout my studies, I have gained practical experience in
+                        programming, database systems, and user interface design through
                         academic courses and team projects.
                     </p>
                     <p>
-                        I enjoy learning new technologies, working collaboratively, 
-                        and applying my knowledge to solve real-world problems. 
-                        My goal is to continue developing my technical skills and 
+                        I enjoy learning new technologies, working collaboratively,
+                        and applying my knowledge to solve real-world problems.
+                        My goal is to continue developing my technical skills and
                         grow as a software developer.
                     </p>
                 </div>
@@ -86,11 +88,7 @@
                 <!-- Search projects by name or technology -->
                 <div class="project-search">
                     <label for="projectSearch">Search Projects</label>
-                    <input
-                        type="search"
-                        id="projectSearch"
-                        placeholder="Search by name or technology..."
-                    >
+                    <input type="search" id="projectSearch" placeholder="Search by name or technology...">
                 </div>
                 <!-- Buttons used to filter projects by category -->
                 <div class="project-filters">
@@ -112,13 +110,10 @@
                     Showing 2 of 2 projects
                 </p>
                 <div class="project-grid">
-                     <!-- Cinema Reservation System project -->
+                    <!-- Cinema Reservation System project -->
                     <article class="project-card" data-category="java">
-                        <img
-                            src="assets/images/cinema-project.svg"
-                            alt="Illustration placeholder for a cinema reservation system project"
-                            loading="lazy"
-                        >
+                        <img src="assets/images/cinema-project.svg"
+                            alt="Illustration placeholder for a cinema reservation system project" loading="lazy">
                         <div class="project-card-content">
                             <h3>Cinema Reservation System</h3>
                             <p>
@@ -126,19 +121,15 @@
                                 reservations using object-oriented programming concepts.
                             </p>
                             <p class="project-tags">Java · OOP · Team Project</p>
-                            <button class="button secondary-button details-button"
-                                    type="button" data-project="cinema">
+                            <button class="button secondary-button details-button" type="button" data-project="cinema">
                                 View Details
                             </button>
                         </div>
                     </article>
                     <!-- Parking Reservation App project -->
                     <article class="project-card" data-category="software">
-                        <img
-                            src="assets/images/parking-project.svg"
-                            alt="Illustration placeholder for a parking reservation application project"
-                            loading="lazy"
-                        >
+                        <img src="assets/images/parking-project.svg"
+                            alt="Illustration placeholder for a parking reservation application project" loading="lazy">
                         <div class="project-card-content">
                             <h3>Parking Reservation App</h3>
                             <p>
@@ -146,8 +137,7 @@
                                 parking availability and reserve suitable parking spaces.
                             </p>
                             <p class="project-tags">Software Engineering · UI · Team Project</p>
-                            <button class="button secondary-button details-button"
-                                    type="button" data-project="parking">
+                            <button class="button secondary-button details-button" type="button" data-project="parking">
                                 View Details
                             </button>
                         </div>
@@ -164,9 +154,8 @@
                     GitHub repositories will appear here soon.
                 </p>
                 <!-- Retry loading GitHub repositories if the request fails -->
-                <button id="githubRetry" class="button secondary-button"
-                type="button" hidden>
-                Retry
+                <button id="githubRetry" class="button secondary-button" type="button" hidden>
+                    Retry
                 </button>
                 <div id="githubRepos" class="project-grid"></div>
             </div>
@@ -188,7 +177,7 @@
                             <span>SQL</span>
                         </div>
                     </div>
-                
+
                     <div class="skill-category">
                         <h3>Web Development</h3>
                         <div class="skill-tags">
@@ -199,7 +188,7 @@
                             <span>Express.js</span>
                         </div>
                     </div>
-                
+
                     <div class="skill-category">
                         <h3>Tools &amp; Technologies</h3>
                         <div class="skill-tags">
@@ -210,7 +199,7 @@
                             <span>MongoDB</span>
                         </div>
                     </div>
-                
+
                 </div>
             </div>
         </section>
@@ -231,40 +220,22 @@
                     <!-- Name input -->
                     <div class="form-group">
                         <label for="name">Name</label>
-                        <input
-                            id="name"
-                            name="name"
-                            type="text"
-                            placeholder="Your name"
-                            required
-                            aria-describedby="nameError"
-                        >
+                        <input id="name" name="name" type="text" placeholder="Your name" required
+                            aria-describedby="nameError">
                         <p id="nameError" class="input-error"></p>
                     </div>
                     <!-- Email input -->
                     <div class="form-group">
                         <label for="email">Email</label>
-                        <input
-                            id="email"
-                            name="email"
-                            type="email"
-                            placeholder="name@example.com"
-                            required
-                            aria-describedby="emailError"
-                        >
+                        <input id="email" name="email" type="email" placeholder="name@example.com" required
+                            aria-describedby="emailError">
                         <p id="emailError" class="input-error"></p>
                     </div>
                     <!-- Message input -->
                     <div class="form-group">
                         <label for="message">Message</label>
-                        <textarea
-                            id="message"
-                            name="message"
-                            rows="5"
-                            placeholder="Write your message"
-                            required
-                            aria-describedby="messageError"
-                        ></textarea>
+                        <textarea id="message" name="message" rows="5" placeholder="Write your message" required
+                            aria-describedby="messageError"></textarea>
                         <p id="messageError" class="input-error"></p>
                     </div>
                     <!-- JavaScript displays a confirmation message after submission -->
@@ -282,26 +253,25 @@
         </div>
     </footer>
     <!-- Project details popup -->
-    <dialog id="projectModal" class="project-modal"
-    aria-labelledby="modalTitle">
+    <dialog id="projectModal" class="project-modal" aria-labelledby="modalTitle">
 
-    <button id="closeModal" class="close-modal"
-        type="button" aria-label="Close project details">
-    &times;
-    </button>
+        <button id="closeModal" class="close-modal" type="button" aria-label="Close project details">
+            &times;
+        </button>
 
-    <h2 id="modalTitle"></h2>
+        <h2 id="modalTitle"></h2>
 
-    <h3>Project Overview</h3>
-    <p id="modalDescription"></p>
+        <h3>Project Overview</h3>
+        <p id="modalDescription"></p>
 
-    <h3>Technologies</h3>
-    <p id="modalTechnologies"></p>
+        <h3>Technologies</h3>
+        <p id="modalTechnologies"></p>
 
-    <h3>Learning Outcomes</h3>
-    <p id="modalLearning"></p>
+        <h3>Learning Outcomes</h3>
+        <p id="modalLearning"></p>
     </dialog>
     <!-- Link to the external JavaScript file -->
     <script src="js/script.js"></script>
 </body>
+
 </html>

@@ -10,7 +10,9 @@
     --border: #dbe3ef;
     --shadow: 0 12px 30px rgba(23, 37, 84, 0.08);
     --max-width: 1100px;
+    --error: #c62828;
 }
+
 /* Dark theme colors */
 body.dark-theme {
     --background: #0f172a;
@@ -22,24 +24,30 @@ body.dark-theme {
     --primary-dark: #93c5fd;
     --border: #334155;
     --shadow: 0 12px 30px rgba(0, 0, 0, 0.25);
+    --error: #fca5a5;
 }
+
 /* Improve button contrast in dark mode */
 body.dark-theme .primary-button,
 body.dark-theme .filter-button.active {
     color: #0f172a;
 }
+
 * {
     box-sizing: border-box;
 }
+
 html {
     scroll-behavior: smooth;
     scroll-padding-top: 100px;
 }
+
 /* Highlight interactive elements during keyboard navigation */
 :focus-visible {
     outline: 3px solid var(--primary);
     outline-offset: 4px;
 }
+
 body {
     margin: 0;
     background: var(--background);
@@ -48,10 +56,12 @@ body {
     line-height: 1.6;
     transition: background-color 0.2s ease, color 0.2s ease;
 }
+
 img {
     display: block;
     width: 100%;
 }
+
 a {
     color: inherit;
 }
@@ -59,9 +69,10 @@ a {
 button,
 input,
 textarea,
-select{
+select {
     font: inherit;
 }
+
 .container {
     width: min(92%, var(--max-width));
     margin: 0 auto;
@@ -120,9 +131,7 @@ select{
 /* Hero */
 .hero {
     padding: 90px 0 80px;
-    background: linear-gradient(
-        135deg, var(--background), var(--surface-alt)
-    );
+    background: linear-gradient(135deg, var(--background), var(--surface-alt));
 }
 
 /* Highlight important hero information */
@@ -136,6 +145,7 @@ select{
     color: var(--muted);
     margin-bottom: 16px;
 }
+
 .hero-content {
     max-width: 800px;
 }
@@ -240,6 +250,7 @@ h3 {
     color: var(--muted);
     font-size: 1.05rem;
 }
+
 /* Project search bar */
 .project-search {
     max-width: 450px;
@@ -265,6 +276,7 @@ h3 {
     outline: 2px solid var(--primary);
     border-color: var(--primary);
 }
+
 /* Project filter buttons */
 .project-filters {
     display: flex;
@@ -295,6 +307,7 @@ h3 {
     color: #ffffff;
     border-color: var(--primary);
 }
+
 /* Project sorting dropdown */
 .project-sort {
     display: flex;
@@ -314,6 +327,7 @@ h3 {
     background: var(--surface);
     color: var(--text);
 }
+
 /* Project search results counter */
 .project-results {
     margin-top: 20px;
@@ -322,6 +336,7 @@ h3 {
     font-size: 0.95rem;
     font-weight: 600;
 }
+
 .project-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -368,9 +383,11 @@ h3 {
     margin-top: 18px;
     color: var(--primary);
 }
+
 .details-button:hover {
     border-color: var(--primary);
 }
+
 /* Project details popup */
 .project-modal {
     width: 90%;
@@ -423,6 +440,7 @@ h3 {
 .close-modal:hover {
     color: var(--primary);
 }
+
 .skills-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -458,6 +476,7 @@ h3 {
     font-size: 0.9rem;
     font-weight: 600;
 }
+
 /* GitHub retry button */
 #githubRetry {
     margin-top: 10px;
@@ -471,6 +490,7 @@ h3 {
 #githubRetry[hidden] {
     display: none;
 }
+
 /* Contact form */
 .contact-form {
     padding: 28px;
@@ -517,13 +537,13 @@ h3 {
 .input-error {
     min-height: 20px;
     margin: 6px 0 0;
-    color: #c62828;
+    color: var(--error);
     font-size: 0.9rem;
 }
 
 /* Highlight fields that contain an error */
 .input-invalid {
-    border-color: #c62828 !important;
+    border-color: var(--error) !important;
 }
 
 /* Footer */
@@ -545,6 +565,7 @@ h3 {
 
 /* Tablet responsive design */
 @media (max-width: 800px) {
+
     .two-column,
     .contact-layout {
         grid-template-columns: 1fr;
@@ -559,6 +580,7 @@ h3 {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 }
+
 /* Mobile responsive design */
 @media (max-width: 620px) {
     .navbar {
@@ -574,11 +596,11 @@ h3 {
         flex-wrap: wrap;
         gap: 10px 18px;
     }
-    
+
     .nav-links a {
         font-size: 0.9rem;
     }
-    
+
     html {
         scroll-padding-top: 160px;
     }
@@ -599,11 +621,13 @@ h3 {
         flex-direction: column;
     }
 }
+
 /* Reduce animations for users who prefer less motion */
 @media (prefers-reduced-motion: reduce) {
     html {
         scroll-behavior: auto;
     }
+
     * {
         transition: none !important;
         animation: none !important;
