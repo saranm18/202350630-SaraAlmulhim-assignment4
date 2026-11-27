@@ -390,6 +390,13 @@ The website maintained a score of 100 in Performance, Accessibility, and Best Pr
 The lower SEO score was affected by the intentional `noindex, nofollow` privacy setting.
 
 Lighthouse reported that the page was blocked from indexing. This restriction was intentionally retained to reduce the public discoverability of the portfolio.
+### 9.5 Live Deployment Testing
+
+The website was deployed successfully using GitHub Pages from the main branch.
+
+All main features were tested on the live website and worked correctly.
+
+The search engine privacy directive was also verified in the deployed HTML source.
 
 ## 10. Technical Challenges and Solutions
 

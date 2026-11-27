@@ -7,6 +7,11 @@ This project is the final version of my personal portfolio website developed thr
 It builds on Assignments 1, 2, and 3 by improving the visual design, adding interactive features, enhancing accessibility, and improving error handling and privacy.
 
 The website showcases my academic background, projects, and technical skills in a responsive and user-friendly interface.
+## Live Deployment
+
+The website is deployed using GitHub Pages and can be accessed here:
+
+[View Live Portfolio](https://saranm18.github.io/202350630-SaraAlmulhim-assignment4/#projects)
 
 ## Technologies Used
 
