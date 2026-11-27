@@ -1,88 +1,94 @@
-# AI Usage Report
+# AI Usage Report – Assignment 4
 
 ## 1. Tools Used & Use Cases
 
-I used ChatGPT (GPT-6) as the main AI-assisted tool for Assignment 3.
+I used ChatGPT (GPT-6.2) as the main AI-assisted tool for Assignment 4.
 
 I used it for:
 
-- Understanding the Assignment 3 requirements and planning the new features.
-- Setting up the local Git repository and organizing commits.
-- Adding GitHub API integration to display public repositories.
-- Implementing project sorting and combining it with filtering.
-- Saving filtering and sorting preferences using `localStorage`.
-- Improving contact form validation using regular expressions and conditions.
-- Adding lazy loading and a custom favicon.
-- Debugging JavaScript problems and browser caching issues.
-- Testing the website using Lighthouse.
-- Reviewing code and updating project documentation.
+- Understanding the assignment requirements and planning the implementation.
+- Improving the website's visual design, colors, and typography.
+- Updating the About Me and Skills sections.
+- Implementing interactive project details popups.
+- Combining live search with existing filtering and sorting functionality.
+- Adding a dynamic project results counter.
+- Improving GitHub API error handling and adding a Retry button.
+- Exploring privacy improvements.
+- Improving responsive navigation and accessibility.
+- Reviewing code and identifying potential improvements.
+- Testing guidance and interpreting Lighthouse results.
+- Git workflow and documentation support.
 
-I worked on the features step by step, reviewed the suggested code, tested it, and made changes based on my understanding.
+I implemented the features step by step using my Assignment 3 files as the starting point.
 
 ## 2. Benefits & Challenges
 
 ### Benefits
 
-Using AI helped me divide the assignment into smaller tasks and understand the JavaScript concepts before implementing them.
+Using AI helped me organize the assignment into smaller tasks and understand the implementation of each feature before moving to the next one.
 
-It helped me learn how to use `fetch()`, `async/await`, sorting methods, `localStorage`, and regular expressions.
+It also helped me explore different design options, improve JavaScript functionality, and identify accessibility and privacy considerations.
 
-AI was also useful for debugging problems, planning tests, and maintaining a clear Git commit history.
+AI was useful for testing guidance, code review, and organizing the project documentation.
 
 ### Challenges and Limitations
 
-One challenge was Safari caching an older version of my JavaScript file, which prevented the GitHub API section from updating correctly. I solved this by clearing the browser cache.
+Some AI suggestions did not match my personal preferences or project requirements. For example, AI suggested adding an education card and an unfinished academic project. I decided not to include them because the existing information was sufficient and the project was not completed.
 
-Another problem happened when I placed the sorting preference restoration code inside the event listener. After investigating the issue, I moved it outside the listener, and the preference worked correctly.
+AI also suggested connecting the contact form to an email application. However, I decided to keep the form as a demonstration to avoid publishing my personal email address.
 
-Some AI suggestions were also more restrictive or complicated than I wanted. For example, I changed the message validation requirement from 10 characters to 2 characters and simplified the form confirmation message.
+Another consideration was the lower Lighthouse SEO score caused by the intentional search engine indexing restriction. I decided to keep this restriction because privacy was more important to me than achieving a perfect SEO score.
 
-These experiences showed me that AI suggestions need to be reviewed, tested, and adjusted.
+These experiences helped me understand that AI suggestions should be evaluated rather than accepted automatically.
 
 ## 3. Learning Outcomes
 
-While using AI, I learned more about:
+Through this assignment, I learned more about:
 
-- Fetching data from an external API using `fetch()` and `async/await`.
-- Displaying API data dynamically using DOM manipulation.
-- Handling API errors using `try...catch`.
-- Sorting projects using `sort()` and `localeCompare()`.
-- Combining project filtering and sorting.
-- Saving and restoring preferences using `localStorage`.
-- Using regular expressions for email validation.
-- Understanding JavaScript event listeners and debugging their behavior.
-- Improving website performance using lazy loading.
-- Testing website performance and accessibility using Lighthouse.
-- Using Git to track meaningful changes and maintain organized commits.
-
-I learned that understanding and testing AI suggestions is more useful than simply copying generated code.
+- Creating interactive popups using the native HTML `dialog` element.
+- Using JavaScript objects to store and display project information.
+- Combining live search, filtering, and sorting.
+- Updating dynamic results using DOM manipulation.
+- Improving API error handling and implementing retry functionality.
+- Using JavaScript array filtering to control displayed content.
+- Improving accessibility through keyboard focus indicators and reduced motion support.
+- Using CSS variables to improve consistency and dark mode readability.
+- Understanding search engine indexing and its privacy limitations.
+- Testing responsive layouts and browser compatibility.
+- Maintaining organized documentation and meaningful Git commits.
 
 ## 4. Responsible Use & Modifications
 
-I reviewed the AI-generated suggestions before applying them to my portfolio.
+I reviewed the AI-generated suggestions and implemented the changes manually in VS Code.
 
-I worked on the assignment one feature at a time, tested the changes, and committed them after verifying that they worked.
+I made several independent decisions throughout the assignment:
 
-I also made my own decisions while implementing the features:
+- Continued from Assignment 3 instead of rebuilding the website.
+- Selected the professional blue color palette from the suggested design options.
+- Preferred a simpler and more natural About Me description.
+- Chose not to include an unfinished academic project.
+- Removed unnecessary suggestions, such as an additional education card.
+- Excluded assignment repositories from the displayed GitHub section.
+- Kept the contact form as a demonstration without publishing personal contact information.
+- Retained the search engine indexing restriction despite its effect on the Lighthouse SEO score.
+- Requested shorter technical documentation to reduce unnecessary repetition.
 
-- Kept the original portfolio design instead of rebuilding it.
-- Used my public GitHub repositories for the API integration.
-- Adjusted message validation to allow shorter messages.
-- Simplified the contact form confirmation message.
-- Corrected the sorting preference restoration code after debugging.
-- Reused existing CSS styles where possible.
-- Tested the new features before committing them.
+I tested the implemented features in Safari and Google Chrome, checked mobile responsiveness, and used Lighthouse to evaluate the website.
 
-An initial Assignment 3 working draft was also generated by ChatGPT, but I chose not to use it directly. Instead, I started from my Assignment 2 files and implemented the changes step by step.
-I also included AI assistance credits in my Git commit messages.
+AI assistance was credited in the relevant Git commit messages.
 
 ## 5. Usage Log
 
 | ID | Tool (model) | Date | Purpose | Files affected | What you changed and how you verified it |
 |---|---|---|---|---|---|
-| C01 | ChatGPT (GPT-6) | Nov. 21, 2026 | Helped plan and implement Assignment 3 features, including GitHub API integration, project sorting, saved preferences, advanced form validation, performance improvements, debugging, testing, Git workflow, and documentation. | `index.html`, `css/styles.css`, `js/script.js`, `README.md`, `.gitignore`, `assets/images/favicon.svg`, `docs/technical-documentation.md`, `docs/ai-usage-report.md` | I implemented and tested the features step by step, modified suggestions, fixed the sorting restoration issue, adjusted form validation, verified GitHub links, and tested the website using Lighthouse. |
-| A01 | ChatGPT (GPT-6) | Nov. 21, 2026 | Generated an initial Assignment 3 reference draft before the step-by-step implementation. | `A01-assignment3-ai-draft.zip` | I chose not to use the generated draft directly. Instead, I started from my Assignment 2 files and implemented the changes step by step. |
+| C01 | ChatGPT (GPT-6.2) | Nov. 27–28, 2026 | Assignment planning, visual improvements, portfolio content, interactive project details, live search, results counter, API error handling, privacy improvements, accessibility, testing, Git workflow, and documentation support. | `index.html`, `css/styles.css`, `js/script.js`, `.gitignore`, `README.md`, `docs/technical-documentation.md`, `docs/ai-usage-report.md` | I implemented the suggested changes step by step, selected my preferred design, adjusted content, rejected unnecessary suggestions, tested functionality in Safari and Chrome, verified mobile responsiveness, and reviewed Lighthouse results. |
 
 ## 6. Declaration
 
 I declare that this report and the attached evidence document all of my AI use in this assignment, with complete and unedited conversations, and that I understand and can explain all the code I submitted. I understand that undeclared AI use or a false declaration will be treated as plagiarism according to KFUPM regulations.
+
+**Name:** Sara Almulhim
+
+**Student ID:** 202350630
+
+**Date:** 28/11/2026
