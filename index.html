@@ -80,6 +80,15 @@
             <div class="container">
                 <p class="section-label">Projects</p>
                 <h2>Some work I have done!</h2>
+                <!-- Search projects by name or technology -->
+                <div class="project-search">
+                    <label for="projectSearch">Search Projects</label>
+                    <input
+                        type="search"
+                        id="projectSearch"
+                        placeholder="Search by name or technology..."
+                    >
+                </div>
                 <!-- Buttons used to filter projects by category -->
                 <div class="project-filters">
                     <button class="filter-button active" type="button" data-filter="all">All</button>
@@ -95,6 +104,10 @@
                         <option value="za">Name (Z-A)</option>
                     </select>
                 </div>
+                <!-- Display the number of matching projects -->
+                <p id="projectResults" class="project-results" role="status">
+                    Showing 2 of 2 projects
+                </p>
                 <div class="project-grid">
                      <!-- Cinema Reservation System project -->
                     <article class="project-card" data-category="java">

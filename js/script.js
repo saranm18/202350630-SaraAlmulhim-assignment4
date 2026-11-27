@@ -9,37 +9,66 @@ if (currentHour < 12) {
 } else {
     greeting.textContent = "Good evening!";
 }
-// Filter projects based on the selected category
+// Search and filter projects
 const filterButtons = document.querySelectorAll(".filter-button");
-const projectCards = document.querySelectorAll(".project-card");
+const projectCards = document.querySelectorAll("#projects .project-card");
+const projectSearch = document.getElementById("projectSearch");
 
+let selectedFilter = "all";
+// Show projects that match both search and category
+function filterProjects() {
+    const searchText = projectSearch.value.trim().toLowerCase();
+    let visibleCount = 0;
+    projectCards.forEach((project) => {
+        const projectCategory = project.dataset.category;
+        const projectText = project.textContent.toLowerCase();
+
+        const matchesCategory =
+            selectedFilter === "all" || projectCategory === selectedFilter;
+
+        const matchesSearch = projectText.includes(searchText);
+
+        if (matchesCategory && matchesSearch) {
+            project.style.display = "block";
+            visibleCount++;
+        } else {
+            project.style.display = "none";
+        }
+    });
+
+    // Update the results counter
+    const projectResults = document.getElementById("projectResults");
+
+    if (visibleCount === 0) {
+        projectResults.textContent = "No matching projects found.";
+    } else {
+        projectResults.textContent =
+            `Showing ${visibleCount} of ${projectCards.length} projects`;
+    }
+}
+
+// Update the selected category
 filterButtons.forEach((button) => {
     button.addEventListener("click", () => {
-        const selectedFilter = button.dataset.filter;
-        // Remember the selected project category
+        selectedFilter = button.dataset.filter;
+
         localStorage.setItem("projectFilter", selectedFilter);
-        // Update the active filter button
+
         filterButtons.forEach((filterButton) => {
             filterButton.classList.remove("active");
         });
 
         button.classList.add("active");
 
-        // Show only projects that match the selected category
-        projectCards.forEach((project) => {
-            const projectCategory = project.dataset.category;
-
-            if (selectedFilter === "all" || projectCategory === selectedFilter) {
-                project.style.display = "block";
-            } else {
-                project.style.display = "none";
-            }
-        });
+        filterProjects();
     });
 });
-// Restore the saved project filter when the page loads
-const savedFilter = localStorage.getItem("projectFilter");
 
+// Filter projects whenever the visitor types
+projectSearch.addEventListener("input", filterProjects);
+
+// Restore the saved project filter
+const savedFilter = localStorage.getItem("projectFilter");
 if (savedFilter) {
     const savedButton = Array.from(filterButtons).find(
         (button) => button.dataset.filter === savedFilter
@@ -49,6 +78,7 @@ if (savedFilter) {
         savedButton.click();
     }
 }
+filterProjects();
 // Sort projects by their names
 const projectSort = document.getElementById("projectSort");
 const projectGrid = document.querySelector("#projects .project-grid");
@@ -162,7 +192,6 @@ contactForm.addEventListener("submit", (event) => {
         isValid = false;
     }
 
-    // Check the message
     // Check the message
     if (message === "") {
         messageError.textContent = "Please enter a message.";

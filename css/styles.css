@@ -234,7 +234,31 @@ h3 {
     color: var(--muted);
     font-size: 1.05rem;
 }
+/* Project search bar */
+.project-search {
+    max-width: 450px;
+    margin-top: 24px;
+}
 
+.project-search label {
+    display: block;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.project-search input {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface);
+    color: var(--text);
+}
+
+.project-search input:focus {
+    outline: 2px solid var(--primary);
+    border-color: var(--primary);
+}
 /* Project filter buttons */
 .project-filters {
     display: flex;
@@ -283,6 +307,14 @@ h3 {
     border-radius: 8px;
     background: var(--surface);
     color: var(--text);
+}
+/* Project search results counter */
+.project-results {
+    margin-top: 20px;
+    margin-bottom: 0;
+    color: var(--muted);
+    font-size: 0.95rem;
+    font-weight: 600;
 }
 .project-grid {
     display: grid;
