@@ -206,7 +206,7 @@ contactForm.addEventListener("submit", (event) => {
     // Show success feedback only if every field is valid
     if (isValid) {
         formStatus.textContent =
-            `Thanks, ${name}! Your message was validated successfully.`;
+            `Thanks, ${name}! Your message was validated successfully. No email was sent.`;
 
         contactForm.reset();
     }
@@ -224,14 +224,19 @@ async function loadGitHubRepos() {
 
     try {
         const response = await fetch(
-            "https://api.github.com/users/saranm18/repos?sort=updated&per_page=6"
+            "https://api.github.com/users/saranm18/repos?sort=updated&per_page=100"
         );
 
         if (!response.ok) {
             throw new Error("Failed to fetch repositories.");
         }
 
-        const repositories = await response.json();
+        const allRepositories = await response.json();
+
+        //Exclude university assignment repositories for privacy
+        const repositories = allRepositories.filter((repo) => {
+            return !repo.name.toLowerCase().includes("assignment");
+        });
 
         // Get the container where repositories will appear
         const githubRepos = document.getElementById("githubRepos");
@@ -262,7 +267,14 @@ async function loadGitHubRepos() {
             githubRepos.appendChild(card);
         });
 
-        githubStatus.textContent = `Found ${repositories.length} repositories.`;
+        // Display the number of selected repositories
+            if (repositories.length === 0) {
+                githubStatus.textContent =
+                    "No featured repositories available at the moment.";
+            } else {
+                githubStatus.textContent =
+                    `Showing ${repositories.length} featured repositories.`;
+            }
             } catch (error) {
                 console.error(error);
                 githubStatus.textContent =
