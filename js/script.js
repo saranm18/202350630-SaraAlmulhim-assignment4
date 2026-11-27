@@ -215,9 +215,12 @@ contactForm.addEventListener("submit", (event) => {
 // Keep the footer year current automatically 
 document.getElementById("year").textContent = new Date().getFullYear();
 // Fetch public repositories from GitHub
+const githubRetry = document.getElementById("githubRetry");
 async function loadGitHubRepos() {
     const githubStatus = document.getElementById("githubStatus");
     githubStatus.textContent = "Loading repositories...";
+    //Hide the retry button while loading
+    githubRetry.hidden = true;
 
     try {
         const response = await fetch(
@@ -262,11 +265,17 @@ async function loadGitHubRepos() {
         githubStatus.textContent = `Found ${repositories.length} repositories.`;
             } catch (error) {
                 console.error(error);
-                githubStatus.textContent = "Unable to load GitHub repositories.";
+                githubStatus.textContent =
+                "Unable to load GitHub repositories. Please try again.";
+            // Show the retry button when the request fails
+            githubRetry.hidden = false;
             }
         }
 
 loadGitHubRepos();
+// Retry the GitHub request when the button is clicked
+githubRetry.addEventListener("click", loadGitHubRepos);
+
 //Information displayed in the project details popup
 const projectDetails = {
     cinema: {

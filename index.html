@@ -160,6 +160,11 @@
                 <p id="githubStatus" role="status" aria-live="polite">
                     GitHub repositories will appear here soon.
                 </p>
+                <!-- Retry loading GitHub repositories if the request fails -->
+                <button id="githubRetry" class="button secondary-button"
+                type="button" hidden>
+                Retry
+                </button>
                 <div id="githubRepos" class="project-grid"></div>
             </div>
         </section>

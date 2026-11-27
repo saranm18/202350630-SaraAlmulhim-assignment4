@@ -452,7 +452,19 @@ h3 {
     font-size: 0.9rem;
     font-weight: 600;
 }
+/* GitHub retry button */
+#githubRetry {
+    margin-top: 10px;
+    color: var(--primary);
+}
 
+#githubRetry:hover {
+    border-color: var(--primary);
+}
+
+#githubRetry[hidden] {
+    display: none;
+}
 /* Contact form */
 .contact-form {
     padding: 28px;
