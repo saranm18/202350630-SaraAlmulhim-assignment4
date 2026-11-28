@@ -54,6 +54,9 @@ The website is deployed using GitHub Pages and can be accessed here:
 ├── docs/
 │   ├── ai-usage-report.md
 │   └── technical-documentation.md
+├── presentation/
+│   ├── slides.pdf
+│   └── demo-video.mp4
 └── .gitignore
 ```
 
@@ -148,6 +151,14 @@ Additional information about the website architecture, implementation, testing, 
 
 `docs/technical-documentation.md`
 
+## Presentation
+
+The final project presentation includes an overview of the application,
+technical implementation, live demonstration, challenges, testing results,
+AI integration, and future improvements.
+
+- [Presentation Slides](presentation/slides.pdf)
+- [Video Demonstration](presentation/demo-video.mp4)
 ## Future Improvements
 
 - Add more completed academic and personal projects.
