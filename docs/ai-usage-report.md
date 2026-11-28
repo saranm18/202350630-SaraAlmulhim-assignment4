@@ -18,6 +18,10 @@ I used it for:
 - Reviewing code and identifying potential improvements.
 - Testing guidance and interpreting Lighthouse results.
 - Git workflow and documentation support.
+- Deploying the website using GitHub Pages.
+- Generating presentation slides that match the portfolio's visual design.
+- Preparing the presentation script and live demonstration plan.
+- Providing guidance on screen recording and video format conversion.
 
 I implemented the features step by step using my Assignment 3 files as the starting point.
 
@@ -77,12 +81,23 @@ I tested the implemented features in Safari and Google Chrome, checked mobile re
 
 AI assistance was credited in the relevant Git commit messages.
 
+For the final presentation, I used ChatGPT to generate an editable
+PowerPoint presentation based on the website's color palette and design.
+
+I reviewed the slides and modified the cover slide by removing
+unnecessary text. I also used AI assistance to prepare the speaking
+script and organize the live demonstration.
+
+I recorded the presentation myself using my own voice and demonstrated
+the deployed website. I used iMovie to convert the recording to MP4
+and verified that the exported video worked correctly.
 ## 5. Usage Log
 
 | ID | Tool (model) | Date | Purpose | Files affected | What you changed and how you verified it |
 |---|---|---|---|---|---|
-| C01 | ChatGPT (GPT-6.2) | Nov. 27–28, 2026 | Assignment planning, visual improvements, portfolio content, interactive project details, live search, results counter, API error handling, privacy improvements, accessibility, testing, Git workflow, and documentation support. | `index.html`, `css/styles.css`, `js/script.js`, `.gitignore`, `README.md`, `docs/technical-documentation.md`, `docs/ai-usage-report.md` | I implemented the suggested changes step by step, selected my preferred design, adjusted content, rejected unnecessary suggestions, tested functionality in Safari and Chrome, verified mobile responsiveness, and reviewed Lighthouse results. |
-
+| C01 | ChatGPT (GPT-6.2) | Nov. 27–28, 2026 | Assignment planning, implementation, design improvements, debugging, privacy, accessibility, testing, documentation, GitHub deployment, presentation preparation, and video conversion guidance. | `index.html`, `css/styles.css`, `js/script.js`, `.gitignore`, `README.md`, `docs/technical-documentation.md`, `docs/ai-usage-report.md`, and presentation files. | I implemented the changes step by step, selected my preferred design, rejected unnecessary suggestions, tested the functionality in Safari and Chrome, verified mobile responsiveness, reviewed Lighthouse results, and tested the deployed website. |
+| A01 | ChatGPT (GPT-6.2) | Nov. 28, 2026 | Generated an editable PowerPoint presentation matching the portfolio's color palette and visual design. | `A01-assignment4-ai-presentation.pptx`, `presentation/slides.pdf` | I reviewed the generated slides, simplified the cover slide by removing unnecessary text, retained the remaining slides, and exported the final presentation as PDF. |
+| A02 | ChatGPT (GPT-6.2) | Nov. 28, 2026 | Generated a speaking script and live demonstration plan for the final presentation. | `presentation/demo-video.mp4` | I used the script as guidance, practiced the presentation, adjusted the delivery, recorded the website demonstration using my own voice, and converted the recording to MP4 using iMovie. | 
 ## 6. Declaration
 
 I declare that this report and the attached evidence document all of my AI use in this assignment, with complete and unedited conversations, and that I understand and can explain all the code I submitted. I understand that undeclared AI use or a false declaration will be treated as plagiarism according to KFUPM regulations.
