@@ -11,7 +11,7 @@ The website showcases my academic background, projects, and technical skills in 
 
 The website is deployed using GitHub Pages and can be accessed here:
 
-[View Live Portfolio](https://saranm18.github.io/202350630-SaraAlmulhim-assignment4/#projects)
+[View Live Portfolio](https://saranm18.github.io/202350630-SaraAlmulhim-assignment4/)
 
 ## Technologies Used
 
